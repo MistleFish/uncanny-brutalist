@@ -1,0 +1,9 @@
+{
+	"id": "uncanny_brutalist",
+	"packs":[
+		{
+			"path":"uncanny_brutalist.pck",
+			"override":true
+		}
+	]
+}

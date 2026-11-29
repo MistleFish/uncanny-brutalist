@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dxgbkt8s3g4k"]
+
+[ext_resource type="Script" uid="uid://qs8trc2g67i" path="res://mods/uncanny_brutalist/mod.gd" id="1_g641v"]
+
+[node name="Mod" type="Node" unique_id=1030106460]
+script = ExtResource("1_g641v")
+metadata/_custom_type_script = "uid://qs8trc2g67i"
