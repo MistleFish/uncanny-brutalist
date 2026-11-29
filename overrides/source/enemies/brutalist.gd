@@ -6,10 +6,8 @@ func _on_word_submitted(words: WordList, _damage: int, _ending_turn: bool) -> vo
 	super._on_word_submitted(words, _damage, _ending_turn)
 	if "uncanny" in words.words:
 		deal_damage(player, 10)
-		#print("is uncanny.... fuck off cunt...")
 	if "canny" in words.words:
 		player.heal(10, false)
-		#print("woa... you ARE canny!")
 
 func _ready():
 	super._ready()
